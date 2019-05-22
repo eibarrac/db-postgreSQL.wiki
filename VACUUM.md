@@ -3,7 +3,7 @@
 
 https://www.postgresql.org/docs/current/routine-vacuuming.html
 
-## Documentación
+## Documentation
 
 ### Cost-based Vacuum Delay
 
