@@ -1,3 +1,0 @@
-# First steps
-## Support
-* [Vacuum and Autovacuum: documentation, commands, tips...](https://github.com/eibarrac/db-postgreSQL/wiki/VACUUM)
