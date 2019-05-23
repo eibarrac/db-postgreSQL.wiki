@@ -1,4 +1,4 @@
-# Database Roles and Privileges
+# Roles and Privileges
 
 ***
 
